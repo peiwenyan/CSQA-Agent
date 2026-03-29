@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langchain-ollama
+langchain-core
+langgraph  # 👈 新增，让 pip 自动拉取兼容版
+langchain-classic # 👈 新增
+sentence-transformers
+faiss-cpu
+tqdm
+ujson
+huggingface-hub
+numpy
+pydantic
+tiktoken
