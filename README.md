@@ -1,4 +1,4 @@
-# 🛠️ Kaeyounglian QA Agent
+# 🛠️ Custorm Service QA Agent
 
 一个基于 **LangChain + RAG + SQLite + Ollama** 的智能客服问答系统。  
 该项目实现了 **订单数据库查询、流程规则检索、FAQ 话术生成** 的一体化客服 Agent，支持 **ReAct 工具调用** 与 **检索增强生成 (RAG)**。
